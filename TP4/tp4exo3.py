@@ -1,8 +1,8 @@
-nMax = 3
+nMax = 10
 v1 = []
 v2 = []
 n=int(input("Entrez la taille effective des vecteurs :" ))
-while n < 1 or n > 3:
+while n < 1 or n > 10:
     print("Resaisissez une valeur comprise entre 1 et {nMax} ? ")
     n = int(input("Erreur. Entrez la taille effective des vecteurs entre 1 et {nMax}  :"))
 print("Saisie du premier vecteur :")
