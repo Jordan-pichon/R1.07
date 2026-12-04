@@ -1,21 +1,23 @@
-liste = [2, 7, 5, 6, 7, 1, 6, 2, 1, 7]
-frequences = {}
+L1 = [2, 7, 5, 6, 7, 1, 6, 2, 1, 7, 6]
 
-for x in liste:
-  if x in frequences:
-      frequences[x] = frequences[x] + 1
-  else:
 
-    frequences[x] = 1
+liste_val = []
+liste_occ = []
+for nb in L1:
+    count = 0
+    if nb not in liste_val:
+        liste_val.append(nb)
+        for nb2 in L1:
+            if nb2 == nb:
+                count += 1
+        liste_occ.append(count)
 
-max_freq = 0
-element_frequent = liste[0]
+val = -1
+nb_occ = -1
 
-for x in liste:
-  if frequences[x] > max_freq:
-    max_freq = frequences[x]
-    element_frequent = x
+for i in range(len(liste_val)):
+    if liste_occ[i] > nb_occ:
+        nb_occ = liste_occ[i]
+        val = liste_val[i]
 
-print(f"Le nombre le plus fréquent dans la liste est le : {element_frequent}, "
-      f"{max_freq}x "
-      )
+print(f"Le nombre le plus frequent dans la liste est la : {val} ({nb_occ} x)")
